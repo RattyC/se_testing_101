@@ -1,0 +1,25 @@
+{
+  "name": "demo-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --project=Chromium",
+    "test:ui": "playwright test --ui",
+    "show-report": "playwright show-report",
+    "test:all": "playwright test",
+    "test:chrome": "playwright test --project=Chromium",
+    "test:firefox": "playwright test --project=Firefox",
+    "test:edge": "playwright test --project=\"Microsoft Edge\"",
+    "test:safari": "playwright test --project=Safari",
+    "postinstall": "playwright install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0"
+  }
+}
